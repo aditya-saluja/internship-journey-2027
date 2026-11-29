@@ -22,6 +22,7 @@ My journey to become a data analyst and cracking and internship
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0832-flipping-an-image) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0883-projection-area-of-3d-shapes) |
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
@@ -160,6 +161,7 @@ My journey to become a data analyst and cracking and internship
 | [0074-search-a-2d-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0074-search-a-2d-matrix) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Linked List
@@ -235,4 +237,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
