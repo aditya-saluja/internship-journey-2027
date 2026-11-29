@@ -25,6 +25,7 @@ My journey to become a data analyst and cracking and internship
 | [0867-transpose-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0883-projection-area-of-3d-shapes) |
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
 | [0941-valid-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0941-valid-mountain-array) |
 | [1260-shift-2d-grid](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -57,6 +58,7 @@ My journey to become a data analyst and cracking and internship
 | [0876-middle-of-the-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0917-reverse-only-letters) |
+| [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
 | [0925-long-pressed-name](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0925-long-pressed-name) |
 ## Hash Table
 |  |
@@ -82,6 +84,7 @@ My journey to become a data analyst and cracking and internship
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
 ## Counting
 |  |
 | ------- |
