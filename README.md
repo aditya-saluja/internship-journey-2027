@@ -31,6 +31,7 @@ My journey to become a data analyst and cracking and internship
 | [1260-shift-2d-grid](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1572-matrix-diagonal-sum) |
@@ -87,6 +88,7 @@ My journey to become a data analyst and cracking and internship
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
 | [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Counting
 |  |
 | ------- |
@@ -109,6 +111,7 @@ My journey to become a data analyst and cracking and internship
 | [0867-transpose-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0883-projection-area-of-3d-shapes) |
 | [1260-shift-2d-grid](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1260-shift-2d-grid) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1572-matrix-diagonal-sum) |
@@ -157,6 +160,7 @@ My journey to become a data analyst and cracking and internship
 | [0074-search-a-2d-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0074-search-a-2d-matrix) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Linked List
 |  |
@@ -227,4 +231,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 <!---LeetCode Topics End-->
