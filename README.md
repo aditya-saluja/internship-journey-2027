@@ -15,6 +15,7 @@ My journey to become a data analyst and cracking and internship
 | [0088-merge-sorted-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
 | [0566-reshape-the-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0661-image-smoother) |
@@ -46,6 +47,7 @@ My journey to become a data analyst and cracking and internship
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0696-count-binary-substrings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0696-count-binary-substrings) |
@@ -63,6 +65,7 @@ My journey to become a data analyst and cracking and internship
 | [0169-majority-element](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0859-buddy-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0859-buddy-strings) |
 ## Divide and Conquer
 |  |
@@ -74,6 +77,7 @@ My journey to become a data analyst and cracking and internship
 | [0088-merge-sorted-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
 ## Counting
 |  |
@@ -143,6 +147,7 @@ My journey to become a data analyst and cracking and internship
 | ------- |
 | [0035-search-insert-position](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0074-search-a-2d-matrix) |
+| [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Linked List
