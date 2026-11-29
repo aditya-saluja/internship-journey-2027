@@ -163,6 +163,7 @@ My journey to become a data analyst and cracking and internship
 | [0035-search-insert-position](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -245,4 +246,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0852-peak-index-in-a-mountain-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
