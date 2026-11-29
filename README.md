@@ -22,6 +22,7 @@ My journey to become a data analyst and cracking and internship
 | [0832-flipping-an-image](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0883-projection-area-of-3d-shapes) |
+| [0941-valid-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0941-valid-mountain-array) |
 | [1260-shift-2d-grid](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
