@@ -27,6 +27,7 @@ My journey to become a data analyst and cracking and internship
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
 | [0941-valid-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0941-valid-mountain-array) |
+| [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
 | [1260-shift-2d-grid](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -85,6 +86,7 @@ My journey to become a data analyst and cracking and internship
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
+| [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
 ## Counting
 |  |
 | ------- |
@@ -217,4 +219,12 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
