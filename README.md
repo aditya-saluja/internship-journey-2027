@@ -20,6 +20,7 @@ My journey to become a data analyst and cracking and internship
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
 | [0566-reshape-the-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0566-reshape-the-matrix) |
+| [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
 | [0661-image-smoother](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0661-image-smoother) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
@@ -193,6 +194,7 @@ My journey to become a data analyst and cracking and internship
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0328-odd-even-linked-list) |
+| [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -272,12 +274,14 @@ My journey to become a data analyst and cracking and internship
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
