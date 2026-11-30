@@ -145,6 +145,7 @@ My journey to become a data analyst and cracking and internship
 | [0205-isomorphic-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0344-reverse-string) |
+| [0402-remove-k-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0402-remove-k-digits) |
 | [0443-string-compression](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -217,6 +218,7 @@ My journey to become a data analyst and cracking and internship
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0739-daily-temperatures) |
@@ -297,6 +299,11 @@ My journey to become a data analyst and cracking and internship
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0739-daily-temperatures) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
