@@ -25,6 +25,7 @@ My journey to become a data analyst and cracking and internship
 | [0661-image-smoother](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0661-image-smoother) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0766-toeplitz-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0832-flipping-an-image) |
@@ -217,6 +218,7 @@ My journey to become a data analyst and cracking and internship
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1544-make-the-string-great) |
@@ -294,4 +296,5 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
