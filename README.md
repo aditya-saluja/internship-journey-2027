@@ -19,6 +19,7 @@ My journey to become a data analyst and cracking and internship
 | [0283-move-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
+| [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0566-reshape-the-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
 | [0661-image-smoother](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0661-image-smoother) |
@@ -78,6 +79,7 @@ My journey to become a data analyst and cracking and internship
 | [0205-isomorphic-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
+| [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0859-buddy-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0859-buddy-strings) |
 ## Divide and Conquer
 |  |
@@ -213,6 +215,7 @@ My journey to become a data analyst and cracking and internship
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -287,4 +290,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0933-number-of-recent-calls) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
