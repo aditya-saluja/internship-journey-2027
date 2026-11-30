@@ -150,6 +150,7 @@ My journey to become a data analyst and cracking and internship
 | [0859-buddy-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0859-buddy-strings) |
 | [0917-reverse-only-letters](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0925-long-pressed-name) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Math
 |  |
 | ------- |
@@ -211,6 +212,7 @@ My journey to become a data analyst and cracking and internship
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
