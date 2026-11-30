@@ -133,6 +133,7 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0205-isomorphic-strings) |
@@ -201,6 +202,7 @@ My journey to become a data analyst and cracking and internship
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0844-backspace-string-compare) |
@@ -252,4 +254,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0278-first-bad-version) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
