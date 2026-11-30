@@ -205,6 +205,7 @@ My journey to become a data analyst and cracking and internship
 | [0020-valid-parentheses](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0143-reorder-list) |
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0844-backspace-string-compare) |
 ## Floyd's Cycle Finding Algorithm
@@ -263,8 +264,10 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
