@@ -26,6 +26,7 @@ My journey to become a data analyst and cracking and internship
 | [0661-image-smoother](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0661-image-smoother) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -314,4 +315,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0402-remove-k-digits) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
