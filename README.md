@@ -23,6 +23,7 @@ My journey to become a data analyst and cracking and internship
 | [0485-max-consecutive-ones](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0566-reshape-the-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0566-reshape-the-matrix) |
+| [0605-can-place-flowers](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0605-can-place-flowers) |
 | [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
 | [0661-image-smoother](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0661-image-smoother) |
 | [0682-baseball-game](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0682-baseball-game) |
@@ -320,6 +321,7 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0402-remove-k-digits) |
+| [0605-can-place-flowers](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0605-can-place-flowers) |
 ## Prefix Sum
 |  |
 | ------- |
