@@ -42,6 +42,7 @@ My journey to become a data analyst and cracking and internship
 | [0941-valid-mountain-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
 | [1260-shift-2d-grid](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -90,6 +91,7 @@ My journey to become a data analyst and cracking and internship
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0859-buddy-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0859-buddy-strings) |
+| [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -106,6 +108,7 @@ My journey to become a data analyst and cracking and internship
 | [0922-sort-array-by-parity-ii](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Counting
 |  |
@@ -269,10 +272,12 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -326,4 +331,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0724-find-pivot-index) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
