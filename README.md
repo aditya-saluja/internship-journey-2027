@@ -20,6 +20,7 @@ My journey to become a data analyst and cracking and internship
 | [0283-move-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0566-reshape-the-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0566-reshape-the-matrix) |
@@ -89,6 +90,7 @@ My journey to become a data analyst and cracking and internship
 | [0205-isomorphic-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0859-buddy-strings](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0859-buddy-strings) |
 | [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
