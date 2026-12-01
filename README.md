@@ -19,6 +19,7 @@ My journey to become a data analyst and cracking and internship
 | [0283-move-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0496-next-greater-element-i) |
 | [0566-reshape-the-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0622-design-circular-queue) |
