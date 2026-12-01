@@ -15,6 +15,7 @@ My journey to become a data analyst and cracking and internship
 | [0073-set-matrix-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0283-move-zeroes) |
@@ -337,4 +338,8 @@ My journey to become a data analyst and cracking and internship
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/aditya-saluja/internship-journey-2027/tree/master/1122-relative-sort-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/aditya-saluja/internship-journey-2027/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
